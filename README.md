@@ -6,15 +6,21 @@ Skill pour Codex et Claude Code qui transforme une transcription de rendez-vous 
 
 Le skill ne devine pas les problèmes de l'entreprise. Il distingue les faits, les déductions et les inconnues, rattache chaque problème à une preuve et signale les informations à obtenir avant de concevoir une solution.
 
-## Utilisation
+## Utilisation simple
 
-Après installation, lance une nouvelle session puis demande :
+Après installation, lance une nouvelle session, colle la transcription et écris simplement :
 
 ```text
-Utilise $oneai-r1-analyzer pour analyser cette transcription de R1.
+Analyse ce R1.
 ```
 
-Colle ensuite la transcription ou indique le chemin du fichier qui la contient.
+Le skill est configuré pour se déclencher automatiquement. Tu peux aussi écrire « Analyse cet appel » ou indiquer le chemin du fichier contenant la transcription.
+
+Si l'agent ne sélectionne pas automatiquement le skill, utilise la commande explicite :
+
+```text
+Utilise $oneai-r1-analyzer pour analyser cette transcription.
+```
 
 ## Installation
 

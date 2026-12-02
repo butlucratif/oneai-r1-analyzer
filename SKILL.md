@@ -1,11 +1,13 @@
 ---
 name: oneai-r1-analyzer
-description: Analyse une transcription de rendez-vous R1 OneAI pour reconstruire les processus de l'entreprise, isoler les problèmes réellement exprimés, qualifier leurs impacts et préparer un brief factuel pour le R2 et une proposition commerciale. Utiliser lorsqu'un membre fournit une transcription, des notes d'appel ou les deux. Ne pas utiliser pour inventer une solution avant la découverte.
+description: Analyse une transcription de rendez-vous R1 OneAI pour reconstruire les processus de l'entreprise, isoler les problèmes réellement exprimés, qualifier leurs impacts et préparer un brief factuel pour le R2 et une proposition commerciale. Se déclenche notamment quand l'utilisateur dit « analyse ce R1 », « analyse cet appel », « voici la transcription » ou fournit des notes de rendez-vous de découverte. Ne pas utiliser pour inventer une solution avant la découverte.
 ---
 
 # OneAI R1 Analyzer
 
 Analyse le rendez-vous sans plaquer de problème ou de solution prédéfinis. Un R1 peut être désordonné, changer de sujet et contenir des conseils du vendeur : lis la totalité avant de conclure.
+
+L'utilisateur n'a pas besoin de connaître le nom technique du skill. Une demande naturelle comme « Analyse ce R1 » accompagnée d'une transcription suffit.
 
 ## Données d'entrée
 
