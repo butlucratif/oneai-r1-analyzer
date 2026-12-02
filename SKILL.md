@@ -23,8 +23,9 @@ Avant toute analyse publique ou partageable, masque les e-mails, numéros, liens
 4. Relève les conséquences mentionnées : temps, argent, qualité, capacité, risque, frustration ou opportunités perdues.
 5. Sépare strictement les faits confirmés, les déductions raisonnables, les inconnues et les contradictions.
 6. Repère les objectifs, contraintes, objections, critères de décision, préférences commerciales et engagements pris.
-7. Propose uniquement des directions de solution à explorer. Ne présente jamais une direction comme validée si l'entreprise ne l'a pas confirmée.
-8. Prépare les questions prioritaires du R2 et le brief de transmission au Proposal Builder.
+7. Pour chaque problème confirmé significatif, construis une correspondance explicite : parole du prospect → problème compris → réponse proposée → manière de vérifier. La réponse reste une hypothèse tant qu'elle n'a pas été validée.
+8. Propose uniquement des directions de solution à explorer. Choisis la réponse la plus simple qui traite la friction ; ne force pas un agent, un canal ou une technologie parce qu'ils sont disponibles.
+9. Prépare les questions prioritaires du R2 et le brief de transmission au Proposal Builder.
 
 Lis [references/analysis-rules.md](references/analysis-rules.md) pour les règles de preuve et [references/output-contract.md](references/output-contract.md) pour le format exact de sortie. Utilise [references/anonymized-example.md](references/anonymized-example.md) uniquement pour comprendre le niveau de preuve attendu, jamais comme liste de problèmes à rechercher.
 
@@ -50,7 +51,8 @@ Rends toujours, dans cet ordre :
 5. **Objectifs, contraintes et objections**.
 6. **Inconnues et contradictions**.
 7. **Questions prioritaires pour le R2** — limitées aux informations qui changeraient la solution, le périmètre ou le prix.
-8. **Directions de solution à valider** — sobres, reliées aux preuves et accompagnées de leurs risques.
-9. **Brief Proposal Builder** — bloc YAML conforme au contrat de sortie.
+8. **Problèmes → réponses proposées** — chaque correspondance commence par une citation courte du prospect et finit par des critères de validation.
+9. **Directions de solution à valider** — sobres, reliées aux preuves et accompagnées de leurs risques.
+10. **Brief Proposal Builder** — bloc YAML conforme au contrat de sortie.
 
 Adapte la longueur à la richesse de l'appel. Une analyse courte et certaine vaut mieux qu'un rapport long rempli d'hypothèses.

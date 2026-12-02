@@ -72,6 +72,26 @@ questions_for_r2:
     purpose: ""
     priority: "high|medium|low"
 
+problem_solution_mappings:
+  - source_quote:
+      timestamp: null
+      quote: ""
+    confirmed_problem: ""
+    operational_consequence: ""
+    proposed_response:
+      title: ""
+      type: "agent|automation|workflow|assistant|dashboard|other"
+      description: ""
+      role_of_ai: ""
+      role_of_humans: ""
+    rationale: ""
+    status: "to_validate"
+    confidence: "high|medium|low"
+    prerequisites: []
+    success_metrics: []
+    questions_to_validate: []
+    risks: []
+
 solution_directions:
   - title: ""
     linked_problem: ""

@@ -56,3 +56,19 @@ Une direction de solution doit préciser :
 - le principal risque ou prérequis.
 
 Évite les architectures techniques détaillées avant la validation du besoin. Le but du R1 Analyzer est de préparer la décision, pas de finaliser le produit.
+
+## Correspondance problème → réponse
+
+Pour chaque problème confirmé qui mérite d'apparaître dans la proposition :
+
+1. conserve une citation courte et représentative ;
+2. explique la conséquence opérationnelle sans exagérer ;
+3. propose une réponse concrète, formulée comme une hypothèse à valider ;
+4. précise ce que l'IA peut préparer et ce qui doit rester sous contrôle humain ;
+5. indique les prérequis, risques, questions de validation et indicateurs observables.
+
+Codex, Claude Code ou un autre outil peuvent servir à construire la réponse, mais leur nom n'est pas le bénéfice commercial. Pars du processus. Choisis la mécanique la plus simple qui traite la friction : rappel, vue de suivi, workflow, automatisation ou agent seulement si l'autonomie est utile et maîtrisable.
+
+Exemple : « J'ai du mal à suivre mes prospects » peut orienter vers un suivi centralisé avec statuts, prochaines actions et rappels. Un agent WhatsApp n'est pertinent que si WhatsApp est un canal réellement utilisé, si les règles de consentement sont compatibles et si le niveau d'autonomie est validé. Sinon, garde cette idée parmi les options à étudier.
+
+Si aucune réponse ne peut être proposée sans hypothèses majeures, écris « investigation requise » et transforme les inconnues en questions de R2.

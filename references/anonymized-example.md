@@ -45,6 +45,15 @@ Cet exemple est inspiré d'un vrai R1, mais les personnes, coordonnées, formula
 - Étapes nécessitant une validation humaine.
 - Définition d'un résultat suffisant pour déclencher un paiement.
 
+### Correspondance attendue
+
+- **Vous nous avez dit** : « Je passe entre une heure et une heure et demie tous les jours. »
+- **Problème compris** : la recherche, la vérification et la préparation manuelles limitent la capacité quotidienne.
+- **Réponse proposée, à valider** : un workflow assisté recherche des entreprises selon des critères validés, rassemble les informations et prépare une base de message ; le dirigeant conserve la sélection et l'envoi.
+- **Pourquoi cette réponse** : elle vise les étapes consommatrices de temps sans supprimer le jugement humain présenté comme important.
+- **Mesure** : temps de préparation par prospect, nombre de prospects préparés et taux de propositions acceptées par le dirigeant. Aucun volume de ventes n'est promis.
+- **À confirmer** : critères de qualification, sources autorisées, niveau de personnalisation et étapes exigeant une validation.
+
 ### Erreurs à éviter
 
 - Affirmer qu'une automatisation complète a été validée.
