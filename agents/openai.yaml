@@ -1,0 +1,4 @@
+interface:
+  display_name: "OneAI R1 Analyzer"
+  short_description: "Analyse un R1 sans inventer les problèmes"
+  default_prompt: "Utilise $oneai-r1-analyzer pour analyser cette transcription de R1 et préparer le brief du R2."
